@@ -19014,6 +19014,9 @@ importers:
       '@modelcontextprotocol/core':
         specifier: 2.2.0
         version: 2.2.0
+      picomatch:
+        specifier: ^4.0.7
+        version: 4.0.7
       zod:
         specifier: 4.6.6
         version: 4.6.6
@@ -19099,6 +19102,9 @@ importers:
       '@modelcontextprotocol/server-filesystem':
         specifier: ^2026.8.31
         version: 2026.8.31(zod@4.6.6)
+      '@types/picomatch':
+        specifier: ^4.0.3
+        version: 4.0.3
 
   packages/mcp/mcp-manager:
     dependencies:
@@ -19582,7 +19588,7 @@ importers:
         version: 4.2.0-alpha.3(@deepseek-ai/cordis-plugin-include@1.2.0-alpha.3)(@deepseek-ai/cordis-plugin-loader@vendor+loader)
       '@deepseek-ai/dsh-host-webserver':
         specifier: '>=0.2.3-alpha.2'
-        version: link:../../host/webserver
+        version: 0.2.3-alpha.4(@deepseek-ai/cordis@4.2.0-alpha.3)
 
   packages/plus/web-search-mixed:
     dependencies:
@@ -26657,6 +26663,11 @@ packages:
     resolution: {integrity: sha512-KNtyz8BqlXBNiiB2E2w2E3tX2UXOC+EKvUXqTisR5wJQQCixQNAromEaW4EXaWWuyQ84PuM57+A89O6IksuhGg==}
     peerDependencies:
       '@deepseek-ai/cordis': ~4.1.0
+
+  '@deepseek-ai/dsh-host-webserver@0.2.3-alpha.4':
+    resolution: {integrity: sha512-ZHYU3NWUZY89iXRoAluokkFqMGk60jqDptXJTUYSRKMYxEYWWBPyE+xRXTGRj2R+9epdeIUO/NO5iW5Zi2RYJA==}
+    peerDependencies:
+      '@deepseek-ai/cordis': ~4.2.0-alpha.3
 
   '@deepseek-ai/dsh-http-proxy@0.1.7-rc.2':
     resolution: {integrity: sha512-sG0bj5U6CX54BLWizf/6QtqYgtbv56qSe7wW/0B+DxmN+TtOr4s+6TRWLLMUxH2SCR9th20SwiEDHvuLf17Q7Q==}
@@ -39273,6 +39284,16 @@ snapshots:
   '@deepseek-ai/dsh-host-webserver@0.2.2-rc.2(@deepseek-ai/cordis@4.0.4)':
     dependencies:
       '@deepseek-ai/cordis': 4.0.4(@deepseek-ai/cordis-plugin-include@1.0.10)(@deepseek-ai/cordis-plugin-loader@1.0.6)
+      '@deepseek-ai/schemastery': link:vendor/schemastery
+      compression: 1.8.1
+      ipaddr.js: 2.5.0
+      negotiator: 1.1.0
+    transitivePeerDependencies:
+      - supports-color
+
+  '@deepseek-ai/dsh-host-webserver@0.2.3-alpha.4(@deepseek-ai/cordis@4.2.0-alpha.3)':
+    dependencies:
+      '@deepseek-ai/cordis': 4.2.0-alpha.3(@deepseek-ai/cordis-plugin-include@1.2.0-alpha.3)(@deepseek-ai/cordis-plugin-loader@vendor+loader)
       '@deepseek-ai/schemastery': link:vendor/schemastery
       compression: 1.8.1
       ipaddr.js: 2.5.0
